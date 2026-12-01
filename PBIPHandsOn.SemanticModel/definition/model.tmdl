@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["financials","MeasuresTable"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table financials
+ref table DateTableTemplate_fcd09d97-028f-4cb4-9fef-bcec5f9a2cea
+ref table LocalDateTable_551f9c6d-e980-4b51-ada6-a8bcaea82f93
+ref table MeasuresTable
+
+ref cultureInfo en-US
+
